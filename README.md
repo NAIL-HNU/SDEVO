@@ -110,3 +110,9 @@ We thank the authors of the following repositories for publicly releasing their 
 - [DEVO](https://github.com/tum-vision/DEVO)
 - [IROS 2025 EvSLAM Challenge](https://nail-hnu.github.io/EvSLAM/)
 - [CVPRW 2025 SLAM Challenge](https://m3ed.io/slam_challenge/)
+
+### 7. License
+
+SDEVO is released under the [MIT License](LICENSE). Third-party components
+kept in this repository (e.g. under `DEVO/thirdparty/`) remain under their
+own licenses.
